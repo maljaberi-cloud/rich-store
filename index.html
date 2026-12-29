@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#415643">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>ريتش | تصفح المتجر داخل التطبيق</title>
+  <meta name="description" content="تسوّق من متاجر سيئون الموثوقة على تطبيق ريتش — توصيل مضمون ودفع آمن.">
+
+  <!-- OpenGraph / WhatsApp Preview Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_YE">
+  <meta property="og:site_name" content="ريتش | Rich">
+  <meta property="og:title" content="متجر موثوق على تطبيق ريتش">
+  <meta property="og:description" content="افتح المتجر مباشرة داخل تطبيق ريتش — توصيل مضمون داخل سيئون عبر الطائر السريع.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="card" aria-labelledby="store-title">
+      <!-- Brand Header -->
+      <header class="brand-bar">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 678 1348" width="22" height="22" focusable="false" aria-hidden="true">
+            <path d="M677.339,660.171l0,654.66c0,17.992 -14.607,32.599 -32.599,32.599l-65.198,0c-17.992,0 -32.599,-14.607 -32.599,-32.599l0,-654.66c0,-17.992 14.607,-32.599 32.599,-32.599l65.198,0c17.992,0 32.599,14.607 32.599,32.599Z" fill="currentColor"/>
+            <circle cx="416.646" cy="343.938" r="130.296" fill="currentColor"/>
+            <path d="M130.397,32.599c71.366,467.03 145.295,935.58 0,1282.232c0,17.992 -14.607,32.599 -32.599,32.599l-65.198,0c-17.992,0 -32.599,-14.607 -32.599,-32.599c147.604,-357.026 79.782,-817.414 0,-1282.232c0,-17.992 14.607,-32.599 32.599,-32.599l65.198,0c17.992,0 32.599,14.607 32.599,32.599Z" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">ريتش | Rich</span>
+          <span class="brand-sub">متاجر سيئون الموثوقة</span>
+        </div>
+      </header>
+
+      <!-- Store Identity -->
+      <div class="store-hero">
+        <div class="avatar-frame" id="avatar-frame">
+          <img
+            id="store-logo"
+            class="store-logo"
+            alt=""
+            width="88"
+            height="88"
+            fetchpriority="high"
+            hidden
+          >
+          <span class="avatar-fallback" id="avatar-fallback" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l1.5-5h15L21 9"/>
+              <path d="M4 9v11h16V9"/>
+              <path d="M9 20v-6h6v6"/>
+            </svg>
+          </span>
+        </div>
+
+        <div class="verified-pill" id="verified-pill" hidden>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+            <path d="M12 2l2.4 2.4 3.4-.3 1.2 3.2 3 1.6-.9 3.3.9 3.3-3 1.6-1.2 3.2-3.4-.3L12 22l-2.4-2.4-3.4.3-1.2-3.2-3-1.6.9-3.3-.9-3.3 3-1.6 1.2-3.2 3.4.3L12 2zm-1.1 13.7l5.3-5.3-1.4-1.4-3.9 3.9-1.7-1.7-1.4 1.4 3.1 3.1z"/>
+          </svg>
+          <span id="verified-label">متجر معتمد في ريتش</span>
+        </div>
+
+        <h1 class="store-title" id="store-title">جاري فتح المتجر في ريتش…</h1>
+        <p class="store-bio" id="store-bio">
+          سيتم تحويلك تلقائياً إلى صفحة المتجر داخل تطبيق ريتش للتصفح والطلب بأمان.
+        </p>
+
+        <p class="status-note" id="status-note" role="status" aria-live="polite">
+          نحاول فتح التطبيق الآن…
+        </p>
+      </div>
+
+      <!-- Primary Actions -->
+      <div class="actions">
+        <a id="open-app-btn" class="btn btn-primary" href="richapp://rich.app/">
+          <span>فتح المتجر في تطبيق ريتش</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </a>
+
+        <button type="button" id="copy-link-btn" class="btn btn-secondary">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2"/>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+          </svg>
+          <span id="copy-link-label">نسخ رابط المتجر</span>
+        </button>
+      </div>
+
+      <!-- Download Section (shown for visitors without Rich installed) -->
+      <section class="download-box" aria-labelledby="download-heading">
+        <h2 class="download-heading" id="download-heading">ليس لديك تطبيق ريتش بعد؟</h2>
+        <p class="download-copy">حمّل التطبيق مجاناً ثم اضغط على الرابط مرة أخرى لفتح المتجر مباشرة.</p>
+
+        <div class="store-badges" id="store-badges">
+          <a id="ios-store-link" class="store-badge" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.15 1.85-1.01 2.96 1.08.08 2.16-.53 2.83-1.33z"/>
+            </svg>
+            <span>App Store</span>
+          </a>
+
+          <a id="android-store-link" class="store-badge" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M3.6 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l.1.1 9.2-9.2v-.2L3.7 2.3l-.1.1zm12.3 12.4l-3-3v-.2l3-3 .1.1 3.6 2c1 .6 1 1.5 0 2.1l-3.6 2-.1 0zm-12 6.8l9.8-5.6-2.4-2.4-7.4 8zm0-19.2l7.4 8 2.4-2.4L3.9 2.4z"/>
+            </svg>
+            <span>Google Play</span>
+          </a>
+
+          <p class="coming-soon-note" id="coming-soon-note">
+            تطبيق ريتش متوفر لأجهزة iPhone و Android — اطلب رابط التحميل من المتجر إذا لم يكن مثبتاً لديك.
+          </p>
+        </div>
+      </section>
+    </section>
+
+    <footer class="page-footer">
+      <p>ريتش · سوق سيئون الموثوق · توصيل مضمون عبر الطائر السريع</p>
+    </footer>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
